@@ -35,7 +35,7 @@ export function Footer() {
               />
             </Link>
             <p className="font-[family-name:var(--font-inter)] text-sm text-[#5a7a9c] leading-relaxed mb-1 max-w-xs font-semibold">
-              Abastecedora de Aceros y Maquilas S.A. de C.V.
+              Abastecedora de Aceros y Maquilas<br />S.A. de C.V.
             </p>
             <p className="font-[family-name:var(--font-inter)] text-xs text-[#5a7a9c] leading-relaxed mb-6 max-w-xs">
               Centro de servicio acero
@@ -148,9 +148,6 @@ export function Footer() {
                 <a href="tel:8183600414" className="font-[family-name:var(--font-inter)] text-sm text-[#1B4375] hover:text-[#FF7F00] transition-colors block">
                   +52 81-8360-0414
                 </a>
-                <a href="tel:80011acero" className="font-[family-name:var(--font-inter)] text-sm text-[#1B4375] hover:text-[#FF7F00] transition-colors block">
-                  +52 800-11 ACERO
-                </a>
               </li>
               <li>
                 <div className="font-[family-name:var(--font-inter)] text-xs text-[#5a7a9c] uppercase tracking-wider mb-1">
@@ -170,9 +167,9 @@ export function Footer() {
                   rel="noopener noreferrer"
                   className="font-[family-name:var(--font-inter)] text-sm text-[#1B4375] hover:text-[#FF7F00] not-italic leading-relaxed transition-colors inline-block"
                 >
-                  Av. Benito Juárez Km 7.5 S/N col. Los Lermas
+                  Av. Benito Juárez Km 7.5 S/N
                   <br />
-                  Guadalupe, N.L. 67188, México
+                  Col. Los Lermas, Guadalupe, N.L. 67188, México
                 </a>
               </li>
             </ul>

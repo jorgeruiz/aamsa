@@ -10,7 +10,7 @@ import { JsonLd } from "@/components/servicios/JsonLd";
 export const metadata: Metadata = {
   title: "Placa de Acero en Diferentes Espesores | Aamsa",
   description:
-    "Venta de placa y planchones de acero A-36, AR-400, SAE 1045, 4140, Brinar, Maxil, Hardox & Strenx Inventario inmediato y corte a la medida.",
+    "Venta de placa y planchones de acero A-36, AR-400, SAE 1045, 4140, Brinar, Maxil, Hardox & Strenx. Inventario inmediato y corte a la medida.",
   alternates: {
     canonical: "https://aamsa.com/productos/placa",
     languages: {
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Placa de Acero en Diferentes Espesores | Aamsa",
     description:
-      "Venta de placa y planchones de acero A-36, AR-400, SAE 1045, 4140, Brinar, Maxil, Hardox & Strenx Inventario inmediato y corte a la medida.",
+      "Venta de placa y planchones de acero A-36, AR-400, SAE 1045, 4140, Brinar, Maxil, Hardox & Strenx. Inventario inmediato y corte a la medida.",
     url: "https://aamsa.com/productos/placa",
     images: [{ url: "https://aamsa.com/og/placa.jpg" }],
     siteName: "Aamsa",

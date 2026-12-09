@@ -20,7 +20,7 @@ const stats = [
     description: "Láser, Plasma CNC, Doblez, Guillotina, Pantógrafo, Rolado",
   },
   {
-    numeric: 5,
+    numeric: 4,
     prefix: "",
     suffix: "",
     label: "Líneas de contacto",
@@ -30,7 +30,6 @@ const stats = [
       { type: "email", value: "ventas@aamsa.com", href: "mailto:ventas@aamsa.com" },
       { type: "whatsapp", value: "+52 81-1511-5660", href: "https://wa.me/528115115660" },
       { type: "phone", value: "+52 81-8360-0414", href: "tel:8183600414" },
-      { type: "phone", value: "+52 800-11 ACERO", href: "tel:80011acero" },
     ],
   },
 ];

@@ -299,7 +299,7 @@ export function NosotrosContent() {
                   <polyline points="22 4 12 14.01 9 11.01" />
                 </svg>
                 <span className="font-[family-name:var(--font-inter)] text-sm text-[#B0C4DE]">
-                  Certificado ISO 9001-2000 desde 2005 por Lloyds Register de México — Actualmente ISO 9001:2015
+                  Certificado ISO 9001-2000 desde 2005 por Lloyds Register de México — Actualmente por LRQA ISO 9001:2015
                 </span>
               </div>
             </MotionSection>

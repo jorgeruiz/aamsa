@@ -275,7 +275,7 @@ export function Hero() {
               {...fadeUp(0.5)}
               className="font-[family-name:var(--font-inter)] text-lg text-[#B0C4DE] max-w-[42ch] leading-relaxed mb-10"
             >
-              720 paneles solares forman parte de nuestro compromiso por reducir el impacto ambiental de nuestras operaciones y avanzar hacia una industria más sustentable.
+              920 paneles solares forman parte de nuestro compromiso por reducir el impacto ambiental de nuestras operaciones y avanzar hacia una industria más sustentable.
             </motion.p>
 
             {/* CTAs */}
@@ -315,7 +315,6 @@ export function Hero() {
               {[
                 { value: "+45", label: "Años de operación" },
                 { value: "6", label: "Procesos integrados" },
-                { value: "NL", label: "Nuevo León" },
               ].map((item) => (
                 <div key={item.label}>
                   <div className="font-[family-name:var(--font-barlow)] text-3xl font-black text-[#FF7F00]">
@@ -326,6 +325,14 @@ export function Hero() {
                   </div>
                 </div>
               ))}
+              <div>
+                <div className="font-[family-name:var(--font-barlow)] text-3xl font-black text-[#FF7F00]">
+                  Nuevo León
+                </div>
+                <div className="font-[family-name:var(--font-inter)] text-[11px] text-[#7A9CC0] uppercase tracking-widest mt-0.5">
+                  México
+                </div>
+              </div>
             </motion.div>
           </div>
 

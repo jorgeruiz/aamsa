@@ -162,12 +162,6 @@ export function Navbar() {
             </nav>
 
             <div className="flex items-center gap-6">
-              <a
-                href="tel:80011acero"
-                className="font-[family-name:var(--font-inter)] text-sm font-medium text-[#1B4375] hover:text-[#FF7F00] transition-colors"
-              >
-                800 11 Acero
-              </a>
               <button
                 onClick={openWhatsAppModal}
                 className="bg-[#FF7F00] hover:bg-[#CC6600] text-white font-[family-name:var(--font-barlow)] text-sm font-bold uppercase tracking-widest px-6 py-2.5 transition-colors duration-200 cursor-pointer"
@@ -299,12 +293,6 @@ export function Navbar() {
           >
             Solicitar Cotización
           </button>
-          <a
-            href="tel:80011acero"
-            className="font-[family-name:var(--font-inter)] text-sm text-center text-[#5a7a9c]"
-          >
-            800 11 Acero
-          </a>
         </nav>
       </div>
     </header>
