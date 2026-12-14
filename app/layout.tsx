@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Barlow_Condensed, Inter } from "next/font/google";
 import "./globals.css";
+import { AttributionTracker } from "@/components/cs/AttributionTracker";
 import { SmoothScrollProvider } from "@/components/providers/SmoothScrollProvider";
 import { WhatsAppModalProvider } from "@/components/ui/WhatsAppModal";
 
@@ -51,6 +52,7 @@ export default function RootLayout({
         <WhatsAppModalProvider>
           <SmoothScrollProvider>{children}</SmoothScrollProvider>
         </WhatsAppModalProvider>
+        <AttributionTracker />
       </body>
     </html>
   );

@@ -2,6 +2,7 @@
 
 import { createContext, useContext, useState, useCallback, ReactNode, FormEvent } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import { sendLead } from "@/lib/cs/lead";
 
 /* ─── GTM helper ─── */
 function pushGTMEvent(eventName: string, data?: Record<string, string>) {
@@ -103,6 +104,17 @@ function WhatsAppFormModal({ onClose }: { onClose: () => void }) {
 
     window.open(waUrl, "_blank", "noopener,noreferrer");
     onClose();
+
+    sendLead({
+      name: form.nombre.trim(),
+      phone: form.telefono.trim(),
+      company: form.empresa.trim(),
+      formId: "cotizacion-whatsapp",
+      fields: {
+        servicio: form.servicio,
+        mensaje: form.mensaje.trim(),
+      },
+    });
   }
 
   function handleChange(field: string, value: string) {

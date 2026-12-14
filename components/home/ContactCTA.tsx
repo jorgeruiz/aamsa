@@ -3,6 +3,7 @@
 import { motion, useReducedMotion } from "framer-motion";
 import { MotionSection } from "@/components/ui/MotionSection";
 import { useWhatsAppModal } from "@/components/ui/WhatsAppModal";
+import { trackClick } from "@/lib/cs/lead";
 
 const contactMethods = [
   {
@@ -119,7 +120,7 @@ export function ContactCTA() {
                 <motion.a
                   key={method.label}
                   href={method.primary ? undefined : method.href}
-                  onClick={method.primary ? (e: React.MouseEvent) => { e.preventDefault(); openWhatsAppModal(); } : undefined}
+                  onClick={method.primary ? (e: React.MouseEvent) => { e.preventDefault(); openWhatsAppModal(); } : () => trackClick("phone_click")}
                   target={!method.primary && method.href.startsWith("http") ? "_blank" : undefined}
                   rel={
                     !method.primary && method.href.startsWith("http")
