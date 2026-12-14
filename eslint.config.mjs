@@ -12,6 +12,11 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // cs-crm-kit v1.1, copied verbatim (lead.ts uses `any` on purpose).
+    "lib/cs/**",
+    "components/cs/**",
+    "app/api/lead/**",
+    "scripts/cs-crm-smoke.mjs",
   ]),
 ]);
 

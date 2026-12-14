@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, FormEvent } from "react";
+import { sendLead, trackClick } from "@/lib/cs/lead";
 
 /* ─── GTM helper ─── */
 function pushGTMEvent(eventName: string, data?: Record<string, string>) {
@@ -88,6 +89,21 @@ export function ContactForm() {
 
     // Open WhatsApp
     window.open(waUrl, "_blank", "noopener,noreferrer");
+
+    sendLead({
+      name: form.nombre.trim(),
+      email: form.email.trim(),
+      phone: form.telefono.trim(),
+      company: form.empresa.trim(),
+      formId: "cotizacion-contacto",
+      fields: {
+        servicio: form.servicio,
+        material: form.material.trim(),
+        espesor: form.espesor.trim(),
+        cantidad: form.cantidad.trim(),
+        mensaje: form.mensaje.trim(),
+      },
+    });
   }
 
   function handleChange(field: string, value: string) {
@@ -121,6 +137,7 @@ export function ContactForm() {
             href={`https://wa.me/528115115660?text=${encodeURIComponent(`Hola, solicité una cotización de ${form.servicio}. Mi nombre es ${form.nombre}.`)}`}
             target="_blank"
             rel="noopener noreferrer"
+            onClick={() => trackClick("whatsapp")}
             className="inline-flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#1DA851] text-white font-[family-name:var(--font-barlow)] text-sm font-bold uppercase tracking-widest px-6 py-3 transition-colors"
           >
             <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">

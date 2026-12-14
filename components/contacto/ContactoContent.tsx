@@ -4,6 +4,7 @@ import { motion, useReducedMotion } from "framer-motion";
 import { MotionSection } from "@/components/ui/MotionSection";
 import { ContactForm } from "@/components/contacto/ContactForm";
 import { useWhatsAppModal } from "@/components/ui/WhatsAppModal";
+import { trackClick } from "@/lib/cs/lead";
 
 const contactMethods = [
   {
@@ -129,7 +130,7 @@ export function ContactoContent() {
                 <MotionSection key={method.label} delay={0.1 + i * 0.06}>
                   <motion.a
                     href={method.isWhatsApp ? undefined : method.href}
-                    onClick={method.isWhatsApp ? (e: React.MouseEvent) => { e.preventDefault(); openWhatsAppModal(); } : undefined}
+                    onClick={method.isWhatsApp ? (e: React.MouseEvent) => { e.preventDefault(); openWhatsAppModal(); } : method.href.startsWith("tel:") ? () => trackClick("phone_click") : undefined}
                     target={!method.isWhatsApp && method.href.startsWith("http") ? "_blank" : undefined}
                     rel={!method.isWhatsApp && method.href.startsWith("http") ? "noopener noreferrer" : undefined}
                     whileHover={shouldReduce ? {} : { y: -2 }}

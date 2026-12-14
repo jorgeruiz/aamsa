@@ -59,3 +59,13 @@ fecha_publicacion: YYYY-MM-DD
 - Slug limpio, inmutable post-publicacion
 - Entrada automatica en sitemap.xml
 - Articulos relacionados por coincidencia de categoria
+
+---
+
+## CRM
+
+**Estado:** Implementado
+
+**Kit:** cs-crm-kit v1.1. Los archivos se copiaron tal cual; `components/cs/AttributionTracker.tsx` conserva la cabecera `cs-crm-kit v1` del origen. El resto del kit declara v1.1.
+
+Inventario de formularios y links: [docs/crm-forms.md](crm-forms.md).

@@ -3,6 +3,7 @@
 import { motion, useReducedMotion } from "framer-motion";
 import { CountUp } from "@/components/animations/CountUp";
 import { MotionSection } from "@/components/ui/MotionSection";
+import { trackClick } from "@/lib/cs/lead";
 
 const stats = [
   {
@@ -110,6 +111,13 @@ export function Stats() {
                       href={line.href}
                       target={line.type === "web" ? "_blank" : undefined}
                       rel={line.type === "web" ? "noopener noreferrer" : undefined}
+                      onClick={
+                        line.type === "whatsapp"
+                          ? () => trackClick("whatsapp")
+                          : line.type === "phone"
+                            ? () => trackClick("phone_click")
+                            : undefined
+                      }
                       className="font-[family-name:var(--font-inter)] text-xs text-[#7A9CC0] hover:text-[#FF7F00] transition-colors flex items-center gap-1.5"
                     >
                       {line.type === "whatsapp" && (
