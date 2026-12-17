@@ -17,6 +17,8 @@ const serviciosLinks = [
 const productosLinks = [
   { href: "/productos/lamina", label: "Lámina" },
   { href: "/productos/placa", label: "Placa" },
+  { href: "/productos/perfiles-ligeros", label: "Perfiles Ligeros" },
+  { href: "/productos/perfiles-estructurales", label: "Perfiles Estructurales" },
   { href: "/productos/joists-girders", label: "Joists & Girders" },
 ];
 

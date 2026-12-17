@@ -23,11 +23,19 @@ const products = [
     image: "/estructurales-home.jpeg",
   },
   {
-    id: "perfiles",
-    title: "Perfiles",
+    id: "perfiles-ligeros",
+    title: "Perfiles Ligeros",
     description:
-      "Perfiles metálicos ligeros y estructurales.",
-    href: "",
+      "PTR, tubería redonda, polín montén y ángulos laminados en frío para construcción ligera e industrial.",
+    href: "/productos/perfiles-ligeros",
+    image: "/perfiles-ligeros-home.jpeg",
+  },
+  {
+    id: "perfiles-estructurales",
+    title: "Perfiles Estructurales",
+    description:
+      "Vigas IPR, canales, ángulos estructurales y perfiles laminados en caliente para proyectos de alto impacto.",
+    href: "/productos/perfiles-estructurales",
     image: "/perfiles-ligeros-home.jpeg",
   },
   {

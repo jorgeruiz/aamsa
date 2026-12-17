@@ -29,7 +29,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     })),
     // Productos — priority 0.8
-    ...['lamina', 'placa'].map((slug) => ({
+    ...['lamina', 'placa', 'perfiles-ligeros', 'perfiles-estructurales'].map((slug) => ({
       url: `${BASE_URL}/productos/${slug}`,
       lastModified: new Date(),
       changeFrequency: 'monthly' as const,
